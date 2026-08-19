@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;"
+    />
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="settings.css" />
+  </head>
+  <body>
+    <div class="settings-shell">
+      <nav class="sidebar">
+        <div class="brand">
+          <span class="wordmark">Vellum</span>
+          <span class="version" id="sidebar-version"></span>
+        </div>
+        <div class="nav-list" id="nav-list"></div>
+      </nav>
+      <main class="content" id="content"></main>
+    </div>
+    <script type="module" src="settings.js"></script>
+  </body>
+</html>

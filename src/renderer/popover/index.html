@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;"
+    />
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="popover.css" />
+  </head>
+  <body>
+    <div class="popover-panel">
+      <header class="popover-header">
+        <span class="wordmark">Vellum</span>
+        <span class="version" id="version"></span>
+      </header>
+
+      <div class="popover-grid">
+        <button class="card effect-card" id="effect-toggle" type="button">
+          <span class="card-icon" id="effect-icon">V</span>
+          <span class="card-text">
+            <span class="card-title">Vellum Effect</span>
+            <span class="card-subtitle" id="effect-status">On</span>
+          </span>
+        </button>
+
+        <button class="card action-card" id="snooze-btn" type="button">
+          <span class="card-icon" id="snooze-icon"></span>
+          <span class="card-text">
+            <span class="card-title" id="snooze-label">Snooze</span>
+          </span>
+        </button>
+
+        <div class="card intensity-card">
+          <div class="intensity-head">
+            <span class="card-title">Intensity</span>
+            <span class="card-title" id="intensity-value">25%</span>
+          </div>
+          <div class="slider-row">
+            <span class="sun sun-sm" id="sun-sm"></span>
+            <input type="range" min="0" max="100" step="1" id="intensity-slider" />
+            <span class="sun sun-lg" id="sun-lg"></span>
+          </div>
+        </div>
+
+        <button class="card action-card" id="exclude-btn" type="button">
+          <span class="card-icon" id="exclude-icon"></span>
+          <span class="card-text">
+            <span class="card-title" id="exclude-label">Disable for App</span>
+          </span>
+        </button>
+
+        <div class="card texture-card">
+          <div class="texture-row" id="texture-row"></div>
+          <button class="link-row" id="all-textures-btn" type="button">
+            <span>All textures</span>
+            <span id="all-textures-chevron"></span>
+          </button>
+        </div>
+      </div>
+
+      <button class="pill-button primary settings-btn" id="open-settings" type="button">Go to Settings</button>
+    </div>
+    <script type="module" src="popover.js"></script>
+  </body>
+</html>

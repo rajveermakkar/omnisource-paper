@@ -1,0 +1,23 @@
+appId: cc.vellum.app
+productName: Vellum
+directories:
+  output: dist
+  buildResources: build
+files:
+  - src/**/*
+  - "!**/*.map"
+mac:
+  category: public.app-category.utilities
+  icon: assets/icons/icon.icns
+  extendInfo:
+    LSUIElement: true
+  target:
+    - target: dmg
+      arch: [universal]
+    - target: zip
+      arch: [universal]
+  identity: null
+  hardenedRuntime: false
+  gatekeeperAssess: false
+dmg:
+  title: "${productName} ${version}"

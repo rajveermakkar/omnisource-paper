@@ -1,0 +1,29 @@
+{
+  "name": "vellum",
+  "productName": "Vellum",
+  "version": "0.1.0",
+  "description": "Open-source screen paper-texture overlay for macOS — an alternative to Paperman.",
+  "main": "src/main/index.js",
+  "author": "Vellum contributors",
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "electron .",
+    "start": "electron .",
+    "icons": "node scripts/generate-icons.js",
+    "build": "npm run icons && electron-builder --mac",
+    "pack": "npm run icons && electron-builder --mac --dir"
+  },
+  "dependencies": {
+    "electron-store": "^8.2.0",
+    "suncalc": "^1.9.0"
+  },
+  "devDependencies": {
+    "electron": "^43.4.1",
+    "electron-builder": "^26.15.3"
+  },
+  "allowScripts": {
+    "electron@31.7.7": true
+  }
+}
